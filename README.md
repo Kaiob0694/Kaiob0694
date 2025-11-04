@@ -5,7 +5,7 @@ Sou Kaio Barbosa, estudante e entusiasta da área de desenvolvimento web e tecno
 Sou uma pessoa curiosa, disciplinada e com grande interesse em entender como as tecnologias se conectam para resolver problemas reais. Gosto de unir lógica e criatividade, sempre em busca de novos desafios que me ajudem a evoluir como desenvolvedor e profissional.
 
 ### 💻 Habilidades Técnicas:
-Sou um profissional em constante aprendizado na área de tecnologia, atualmente **estudando para me tornar desenvolvedor Full Stack com foco em Python** e cursando o **tecnólogo em Análise e Desenvolvimento de Sistemas**.  
+Sou um profissional em constante aprendizado na área de tecnologia, atualmente **estudando para me tornar desenvolvedor Full Stack com foco em Python** e inciciando  **tecnólogo em Análise e Desenvolvimento de Sistemas**.  
 
 ### 🧠 Áreas de Conhecimento
 - **Desenvolvimento Web:** criação de interfaces modernas e responsivas com **HTML, CSS e JavaScript**.  
